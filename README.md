@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="./chibi.gif" alt="Two Gacha chibi characters side by side" width="320"/>
+<img src="unstable-smp-unstable-universe.webp" alt="Two Gacha chibi characters side by side" width="320"/>
 
 <br><br>
 
