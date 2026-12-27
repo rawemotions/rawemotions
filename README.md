@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**rawemotions/rawemotions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>$\texttt{\color{#8CE99A}{, \ thank \ you \ for \ being \ my \ friend \ . \ . \ '}}$</sub>
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://pic.surf/kWD2Mg" alt="Two Gacha chibi characters side by side" width="260"/>
+
+<br><br>
+
+<sub>$\texttt{\color{#C084FC}{anytime \ dude}}$</sub>
+
+<br>
+
+<sub>[$\texttt{\color{#99E2E2}{Ata}}$](https://rawemotions.atabook.org/)</sub>
+
+</div>
