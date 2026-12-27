@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="./chibi.gif" alt="Two Gacha chibi characters side by side" width="320"/>
+<img src="ezgif.com-gif-maker (1).gif" alt="Two Gacha chibi characters side by side" width="320"/>
 
 <br><br>
 
