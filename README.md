@@ -16,6 +16,6 @@
 
 <br>
 
-<sub><a href="https://atabook.org">✦ ᴀᴛᴀ</a></sub>
+<sub><a href="https://atabook.org">✦ ꜱɪɢɴ ᴀᴛᴀ, ᴛʜᴀɴᴋʏᴏᴜ</a></sub>
 
 </div>
