@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>$\textit{\color{#8CE99A}{, \ Thank \ you \ for \ being \ my \ friend... \ '}}$</sub>
+<sub>$\mathit{\color{#8CE99A}{, \ \text{“}Thank \ you \ for \ being \ my \ friend...\text{”} \ '}}$</sub>
 
 <br><br>
 
@@ -8,10 +8,10 @@
 
 <br><br>
 
-<sub>$\textit{\color{#C084FC}{Anytime, \ dude.}}$</sub>
+<sub>$\mathit{\color{#C084FC}{\text{“}Anytime, \ dude.\text{”}}}$</sub>
 
 <br>
 
-<sub>$\href{https://atabook.org}{\textit{\color{#99E2E2}{Ata}}}$</sub>
+<sub><a href="https://atabook.org">$\mathit{\color{#99E2E2}{Ata}}$</a></sub>
 
 </div>
