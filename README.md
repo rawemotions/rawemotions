@@ -1,19 +1,21 @@
 <div align="center">
 
-<sub>$\color{#8CE99A}{\textit{, “Thank you for being my friend...” '}}$</sub>
+<sub>$\color{#8CE99A}{\text{, “𝑇ℎ𝑎𝑛𝑘 𝑦𝑜𝑢 𝑓𝑜𝑟 𝑏𝑒𝑖𝑛𝑔 𝑚𝑦 𝑓𝑟𝑖𝑒𝑛𝑑...” '}}$</sub>
 
 <br><br>
 
-<img src="./chibi.webp" alt="Two Gacha chibi characters side by side" width="320"/>
+<sub>ʚ (ʙᴏʀᴇᴅ ʙʏ ʟᴀᴜꜰᴇʏ ᴍᴇɴᴛɪᴏɴᴇᴅ)</sub>
+<br>
+<img src="./74674c2b6a6bd3095a7553287ff38cba.jpg" width="320"/>
+<br>
+<sub>ᴄʀᴇᴅꜱ ᴛᴏ ᴛᴡᴏᴡ09 ᴏɴ ᴛᴡɪᴛᴛᴇʀ</sub>
 
 <br><br>
 
-<sub>$\color{#C084FC}{\textit{“Anytime, dude.”}}$</sub>
+<sub>$\color{#C084FC}{\text{“𝐴𝑛𝑦𝑡𝑖𝑚𝑒, 𝑑𝑢𝑑𝑒.”}}$</sub>
 
 <br>
 
-<a href="https://rawemotions.atabook.org/">
-  <img src="https://demolab.com" alt="Ata" />
-</a>
+<sub>ʚ <a href="https://atabook.org">ᴀᴛᴀ</a></sub>
 
 </div>
