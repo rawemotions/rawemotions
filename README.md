@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="./chibi.gif" alt="Two Gacha chibi characters side by side" width="320"/>
+<img src="./chibi.webp" alt="Two Gacha chibi characters side by side" width="320"/>
 
 <br><br>
 
@@ -13,9 +13,7 @@
 <br>
 
 <a href="https://rawemotions.atabook.org/">
-
-<sub>$\color{#99E2E2}{\textit{Ata}}$</sub>
-
+  <img src="https://demolab.com" alt="Ata" />
 </a>
 
 </div>
