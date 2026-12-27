@@ -16,6 +16,6 @@
 
 <br>
 
-<sub><a href="[https://atabook.org](https://rawemotions.atabook.org/)">✦ ꜱɪɢɴ ᴀᴛᴀ, ᴛʜᴀɴᴋ ʏᴏᴜ</a> &nbsp;·&nbsp; <a href="https://discord.com/users/1226156884000637018">ᴍʏ ᴅɪꜱᴄᴏʀᴅ ⋆</a></sub>
+<sub><a href="[https://atabook.org](https://rawemotions.atabook.org)">✦ ꜱɪɢɴ ᴀᴛᴀ, ᴛʜᴀɴᴋ ʏᴏᴜ</a> &nbsp;·&nbsp; <a href="https://discord.com/users/1226156884000637018">ᴍʏ ᴅɪꜱᴄᴏʀᴅ ⋆</a></sub>
 
 </div>
