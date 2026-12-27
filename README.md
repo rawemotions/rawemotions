@@ -8,7 +8,7 @@
 <br>
 <img src="./74674c2b6a6bd3095a7553287ff38cba.jpg" width="320"/>
 <br>
-<sub>⧗ ᴄʀᴇᴅꜱ ᴛᴏ ᴛᴡᴏᴡ09 ᴏɴ ᴛᴡɪᴛᴛᴇʀ</sub>
+<sub>ᴄʀᴇᴅꜱ ᴛᴏ ᴛᴡᴏᴡ09 ᴏɴ ᴛᴡɪᴛᴛᴇʀ</sub>
 
 <br><br>
 
@@ -16,6 +16,6 @@
 
 <br>
 
-<sub><a href="https://atabook.org">✦ ꜱɪɢɴ ᴀᴛᴀ, ᴛʜᴀɴᴋʏᴏᴜ</a></sub>
+<sub><a href="https://atabook.org">✦ ꜱɪɢɴ ᴀᴛᴀ, ᴛʜᴀɴᴋ ʏᴏᴜ</a> &nbsp;·&nbsp; <a href="https://discord.com">ᴍʏ ᴅɪꜱᴄᴏʀᴅ ⋆</a></sub>
 
 </div>
