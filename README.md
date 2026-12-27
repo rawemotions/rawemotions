@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>$\color{#8CE99A}{\text{, “𝑇ℎ𝑎𝑛𝑘 𝑦𝑜𝑢 𝑓𝑜𝑟 𝑏𝑒𝑖𝑛𝑔 𝑚𝑦 𝑓𝑟𝑖𝑒𝑛𝑑...” '}}$</sub>
+<sub>$\color{#8CE99A}{\text{ʚ “𝑇ℎ𝑎𝑛𝑘 𝑦𝑜𝑢 𝑓𝑜𝑟 𝑏𝑒𝑖𝑛𝑔 𝑚𝑦 𝑓𝑟𝑖𝑒𝑛𝑑...”}}$</sub>
 
 <br><br>
 
@@ -12,10 +12,10 @@
 
 <br><br>
 
-<sub>$\color{#C084FC}{\text{“𝐴𝑛𝑦𝑡𝑖𝑚𝑒, 𝑑𝑢𝑑𝑒.”}}$</sub>
+<sub>$\color{#C084FC}{\text{☯︎ “𝐴𝑛𝑦𝑡𝑖𝑚𝑒, 𝑑𝑢𝑑𝑒.”}}$</sub>
 
 <br>
 
-<sub>ʚ <a href="https://atabook.org">ᴀᴛᴀ</a></sub>
+<sub><a href="https://atabook.org">✦ ᴀᴛᴀ</a></sub>
 
 </div>
